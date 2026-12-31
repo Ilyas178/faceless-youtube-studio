@@ -1,0 +1,14 @@
+{
+  "name": "ilyas178",
+  "description": "Claude skills for video creators",
+  "owner": {
+    "name": "Ilyas"
+  },
+  "plugins": [
+    {
+      "name": "faceless-youtube-studio",
+      "source": "./plugins/faceless-youtube-studio",
+      "description": "Runs a faceless YouTube channel end to end: niche, setup, ideas, titles, thumbnails, scripts, shot lists, production and channel review."
+    }
+  ]
+}

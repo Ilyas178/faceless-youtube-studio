@@ -1,0 +1,12 @@
+{
+  "name": "faceless-youtube-studio",
+  "version": "1.0.0",
+  "description": "Runs a faceless YouTube channel end to end: niche, setup, ideas, titles, thumbnails, scripts, shot lists, production and channel review.",
+  "author": {
+    "name": "Ilyas"
+  },
+  "homepage": "https://github.com/Ilyas178/faceless-youtube-studio",
+  "repository": "https://github.com/Ilyas178/faceless-youtube-studio",
+  "license": "MIT",
+  "keywords": ["youtube", "faceless", "video", "script", "thumbnail"]
+}
