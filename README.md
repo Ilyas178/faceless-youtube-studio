@@ -6,7 +6,7 @@ A Claude skill that runs a faceless YouTube channel from niche to finished video
 
 ### Claude app (web or desktop)
 
-1. Download [faceless-youtube-studio.zip](https://github.com/Ilyas178/faceless-youtube-studio/releases/latest/download/faceless-youtube-studio.zip). Do not unzip it.
+1. Download [faceless-youtube-studio.zip](https://github.com/Ilyas178/faceless-youtube-studio/raw/main/download/faceless-youtube-studio.zip). Do not unzip it.
 2. In Claude, open **Plugins** in the sidebar, or go to [claude.ai/plugins](https://claude.ai/plugins).
 3. Click **Add**, then **Upload plugin**, and choose the ZIP.
 
